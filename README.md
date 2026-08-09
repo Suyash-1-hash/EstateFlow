@@ -45,6 +45,32 @@ Real Estate Final/
     └── real_estate_full_setup.sql  # Full schema + stored procedures + sample data
 ```
 
+
+
+## Admin UI
+![alt text](<Screenshot 2026-08-09 235458.png>)
+
+## Admin Dashboard
+![alt text](<Screenshot 2026-08-09 235600.png>)
+
+## Owner UI
+![alt text](<Screenshot 2026-08-09 235955.png>)
+
+## Buyer UI
+![alt text](<Screenshot 2026-08-10 000111.png>)
+
+## Agent UI
+![alt text](<Screenshot 2026-08-10 000217.png>)
+
+
+## ER Diagram of Project
+![alt text](<Screenshot 2026-08-10 000912.png>)
+
+## Relationships used in Project
+![alt text](<Screenshot 2026-08-10 001007.png>)
+
+
+
 ## Getting Started
 
 ### Prerequisites
