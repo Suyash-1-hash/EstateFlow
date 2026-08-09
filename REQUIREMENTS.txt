@@ -1,0 +1,42 @@
+# Real Estate Management System — Requirements
+#
+# This project is NOT a Python project, so dependencies are managed by:
+#   - backend/pom.xml      (Maven, Java/Spring Boot dependencies)
+#   - frontend/package.json (npm, React/Vite dependencies)
+#
+# Below are the tools/software you need installed on your machine to build and run it.
+
+## Backend (Spring Boot)
+Java JDK          >= 17
+Maven             >= 3.9   (or use the included mvnw wrapper if present)
+Spring Boot        3.3.5
+spring-boot-starter-web
+spring-boot-starter-jdbc
+spring-boot-starter-validation
+mysql-connector-j  (runtime)
+lombok             (optional, compile-time)
+spring-boot-starter-test (test scope)
+
+## Frontend (React + Vite)
+Node.js           >= 18
+npm               >= 9
+react              ^18.3.1
+react-dom          ^18.3.1
+react-router-dom    ^6.28.0
+axios               ^1.7.7
+vite                ^5.4.10 (dev)
+@vitejs/plugin-react ^4.3.2 (dev)
+
+## Database
+MySQL              >= 8.0
+  - Run database/real_estate_full_setup.sql to create schema + sample data.
+
+## Setup commands
+# Backend
+cd backend
+mvn spring-boot:run
+
+# Frontend
+cd frontend
+npm install
+npm run dev
